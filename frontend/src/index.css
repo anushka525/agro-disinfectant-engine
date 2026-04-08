@@ -1,0 +1,55 @@
+:root {
+  font-family: 'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif;
+  font-size: 16px;
+  line-height: 1.45;
+  color: #22352a;
+  background: #dfeab8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 12% 14%, rgba(245, 251, 201, 0.6), transparent 34%),
+    radial-gradient(circle at 86% 9%, rgba(227, 239, 168, 0.55), transparent 31%),
+    radial-gradient(circle at 50% 100%, rgba(205, 221, 128, 0.28), transparent 55%),
+    repeating-radial-gradient(
+      ellipse at center,
+      rgba(139, 170, 76, 0.09) 0,
+      rgba(139, 170, 76, 0.09) 2px,
+      transparent 2px,
+      transparent 11px
+    ),
+    linear-gradient(180deg, #edf5c8 0%, #dbe7aa 100%);
+  background-blend-mode: normal, normal, normal, soft-light, normal;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    100deg,
+    rgba(121, 148, 69, 0.12) 0px,
+    rgba(121, 148, 69, 0.12) 1px,
+    transparent 1px,
+    transparent 12px
+  );
+  opacity: 0.35;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}

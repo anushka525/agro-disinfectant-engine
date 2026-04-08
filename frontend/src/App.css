@@ -1,0 +1,168 @@
+.app-shell {
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 2.4rem 0 3rem;
+  display: grid;
+  gap: 1.2rem;
+}
+
+.hero-block {
+  background: linear-gradient(135deg, #113227 0%, #1b5946 58%, #d1a136 100%);
+  color: #f5f6ea;
+  border-radius: 18px;
+  padding: 1.6rem;
+  box-shadow: 0 20px 50px rgba(8, 26, 20, 0.25);
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  opacity: 0.9;
+}
+
+.hero-block h1 {
+  margin: 0.4rem 0 0.6rem;
+  font-size: clamp(1.5rem, 3vw, 2.3rem);
+  color: #ffffff;
+}
+
+.subtext {
+  color: #d8e5de;
+  margin: 0;
+}
+
+.panel {
+  background: #f8f5eb;
+  border: 1px solid #dccfad;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.panel h2 {
+  margin-top: 0;
+}
+
+.panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.form-grid label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: #2b3428;
+}
+
+.full {
+  grid-column: 1 / -1;
+}
+
+input,
+select,
+textarea {
+  border: 1px solid #b9af91;
+  border-radius: 10px;
+  padding: 0.62rem 0.72rem;
+  font-size: 0.96rem;
+  color: #1d221f;
+  background: #ffffff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #2e6f59;
+  border-color: #2e6f59;
+}
+
+.actions {
+  margin-top: 0.2rem;
+}
+
+.primary-btn,
+.ghost-btn {
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.primary-btn {
+  background: #2e6f59;
+  color: #f8fffb;
+  padding: 0.65rem 1rem;
+}
+
+.primary-btn:disabled {
+  opacity: 0.75;
+  cursor: not-allowed;
+}
+
+.ghost-btn {
+  background: #e8dcc1;
+  color: #20372d;
+  padding: 0.52rem 0.8rem;
+}
+
+.error {
+  margin-top: 0.9rem;
+  border-radius: 10px;
+  border: 1px solid #c94343;
+  background: #ffe9e9;
+  color: #7c1f1f;
+  padding: 0.65rem 0.75rem;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.result-card {
+  background: #ffffff;
+  border: 1px solid #d8cba9;
+  border-radius: 10px;
+  padding: 0.8rem;
+}
+
+.result-card h3 {
+  margin-top: 0;
+}
+
+pre {
+  margin: 0;
+  background: #17211d;
+  color: #edf8f0;
+  padding: 0.8rem;
+  border-radius: 8px;
+  max-height: 420px;
+  overflow: auto;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    width: min(1100px, 94vw);
+    padding-top: 1.3rem;
+  }
+
+  .form-grid,
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+}
